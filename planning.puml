@@ -1,0 +1,45 @@
+@startgantt gantt
+
+printscale weekly
+--Kick off--
+Project                                     starts at 2021-9-21
+
+[Preparer un planning general] as [Plan]    starts at 2021-9-21 and ends at 2021-10-5
+[Étudier l'etat de l'art] as [EA]           starts at 2021-9-21 and ends at 2021-10-12
+[Trouver une DB] as [DB]                    starts at 2021-9-21 and ends at 2021-10-5
+[Analyser le dataset] as [ADB]              starts at [DB]'s end and ends at 2021-10-19
+[Tensorflow sur le dataset] as [TDB]        starts at [EA]'s end and ends at 2021-10-26
+--Conception--
+[Ecrire Cahier des charge] as [CS]          starts at 2021-9-21 and ends at 2021-10-5
+[Spécifications detaillé] as [SD]          starts at [CS]'s end and ends at 2021-10-19
+[Ajouter les tâches de realisations au planning]        happens 2021-10-19
+--Réalisations--
+[Réalisations] as [R]                       starts at [SD]'s end and ends 2022-1-11 and is colored in white/black
+[Télécharger le dataset] as [dl]            starts at [SD]'s end and lasts 3 weeks and is colored in blue/Green
+[initiation Tensorflow] as [at]             starts at [SD]'s end and lasts 3 weeks and is colored in Yellow/Green
+
+[Analyser la database] as [adb]             starts at [at]'s end and lasts 1 weeks and is colored in blue/Green
+[Découpage de la database] as [dd]          starts at [adb]'s end and lasts 1 weeks and is colored in blue/Green
+
+
+[Appliquer Tensorflow a la db] as [tdb]          starts at [dd]'s end and lasts 5 weeks  and is colored in Yellow/Green
+[Ecrire le rapport] as [ra]                 starts at [adb]'s end and lasts 9 weeks  and is colored in red/Green
+
+[Preparation défense]                       starts at 2022-1-17 and ends at 2022-1-31 and is colored in brown/Green
+
+--Dead lines--
+[Kick off]                           happens 2021-9-21
+[Rendu du projet]                           happens 2022-1-17
+[Défense du projet]                         happens 2022-1-31
+
+--Hors projet--
+[Travail autonome] lasts 7 days and starts at 2021-10-11 and is colored in Fuchsia/FireBrick
+[Travail autonome2] lasts 7 days and starts at 2021-11-8 and is colored in Fuchsia/FireBrick
+
+[Vac noël] lasts 14 days
+[Vac noël] starts at 2021-12-27
+[Vac noël] is colored in GreenYellow/Green
+
+@endgantt
+
+
